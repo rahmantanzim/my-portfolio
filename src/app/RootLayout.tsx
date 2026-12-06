@@ -2,6 +2,7 @@ import { Suspense } from 'react'
 import { Outlet } from 'react-router-dom'
 import { Footer } from '@/components/layout/Footer'
 import { Navbar } from '@/components/layout/Navbar'
+import { Dock } from '@/features/dock/Dock'
 import { XRayOverlay } from '@/features/xray/XRayOverlay'
 import { useScrollManagement } from '@/hooks/useScrollManagement'
 
@@ -20,6 +21,7 @@ export function RootLayout() {
         </Suspense>
       </main>
       <Footer />
+      <Dock />
       <XRayOverlay />
     </div>
   )
