@@ -15,7 +15,10 @@ export function ProjectCard({ project }: { project: Project }) {
   const fallbackHref = project.links.live ?? project.links.github
 
   return (
-    <article className="glass card-hover group relative flex h-full flex-col overflow-hidden rounded-2xl">
+    <article
+      data-xray="ProjectCard"
+      data-xray-props={`slug="${project.slug}"`}
+      className="glass card-hover group relative flex h-full flex-col overflow-hidden rounded-2xl">
       <div className="relative overflow-hidden">
         <ProjectImage
           project={project}

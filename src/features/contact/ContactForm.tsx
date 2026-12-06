@@ -15,7 +15,7 @@ export function ContactForm() {
   const fieldClass = (hasError: boolean) => cn(inputClass, hasError ? 'border-danger' : 'border-border')
 
   return (
-    <form noValidate onSubmit={onSubmit} className="space-y-5" aria-describedby="form-status">
+    <form data-xray="ContactForm" noValidate onSubmit={onSubmit} className="space-y-5" aria-describedby="form-status">
       <div>
         <label htmlFor="name" className="mb-2 block text-sm font-medium">
           Name

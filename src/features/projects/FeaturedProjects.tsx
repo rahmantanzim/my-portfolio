@@ -13,7 +13,7 @@ export function FeaturedProjects() {
   const featured = projects.filter((p) => p.featured).slice(0, MAX_FEATURED)
 
   return (
-    <section id="projects" tabIndex={-1} aria-labelledby="projects-title" className="section">
+    <section id="projects" data-xray="FeaturedProjects" tabIndex={-1} aria-labelledby="projects-title" className="section">
       <div aria-hidden className="ambient top-1/4 -right-40" />
       <div className="container-page">
         <SectionHeader

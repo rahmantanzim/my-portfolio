@@ -5,7 +5,7 @@ import { skillGroups } from '@/data/experience'
 
 export function Skills() {
   return (
-    <section id="skills" tabIndex={-1} aria-labelledby="skills-title" className="section">
+    <section id="skills" data-xray="Skills" tabIndex={-1} aria-labelledby="skills-title" className="section">
       <div aria-hidden className="ambient bottom-0 -left-40" />
       <div className="container-page">
         <SectionHeader id="skills-title" eyebrow="Toolkit" title="Skills &amp;" accent="tools" />

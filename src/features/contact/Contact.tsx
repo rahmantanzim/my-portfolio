@@ -12,7 +12,7 @@ const details = [
 
 export function Contact() {
   return (
-    <section id="contact" tabIndex={-1} aria-labelledby="contact-title" className="section">
+    <section id="contact" data-xray="Contact" tabIndex={-1} aria-labelledby="contact-title" className="section">
       <div aria-hidden className="ambient top-1/2 left-1/4" />
       <div className="container-page">
         <SectionHeader

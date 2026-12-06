@@ -26,7 +26,7 @@ function TimelineDot({ current }: { current: boolean }) {
 
 export function Experience() {
   return (
-    <section id="experience" tabIndex={-1} aria-labelledby="experience-title" className="section">
+    <section id="experience" data-xray="Experience" tabIndex={-1} aria-labelledby="experience-title" className="section">
       <div aria-hidden className="ambient top-1/3 -left-40" />
       <div className="container-page">
         <SectionHeader
@@ -50,7 +50,11 @@ export function Experience() {
                 <li key={entry.item.id} className="relative grid md:grid-cols-2 md:gap-16">
                   <TimelineDot current={current} />
                   <Reveal className={cn('pl-8 md:pl-0', right ? 'md:col-start-2' : 'md:text-right')}>
-                    <article className="glass card-hover rounded-2xl p-6 text-left md:p-7">
+                    <article
+                      data-xray="TimelineEntry"
+                      data-xray-props={`kind="${entry.kind}"`}
+                      className="glass card-hover rounded-2xl p-6 text-left md:p-7"
+                    >
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <p className="text-sm font-medium text-primary">
                           {isEducation

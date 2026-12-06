@@ -43,6 +43,7 @@ export function Navbar() {
 
   return (
     <header
+      data-xray="Navbar"
       className={cn(
         'fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-300',
         isScrolled || isOpen ? 'glass-strong border-x-0 border-t-0' : 'border-b border-transparent',
