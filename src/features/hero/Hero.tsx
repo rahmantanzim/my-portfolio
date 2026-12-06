@@ -2,12 +2,13 @@ import { ArrowRight, Download, MapPin } from 'lucide-react'
 import { Button } from '@/components/ui/Button'
 import { SocialLinks } from '@/components/ui/SocialLinks'
 import { site } from '@/config/site'
+import { XRayToggle } from '@/features/xray/XRayToggle'
 import { Particles } from './Particles'
 import { SkillMarquee } from './SkillMarquee'
 
 export function Hero() {
   return (
-    <section aria-labelledby="hero-title" className="relative isolate overflow-hidden">
+    <section aria-labelledby="hero-title" data-xray="Hero" className="relative isolate overflow-hidden">
       {/* Background: grid horizon image fading into the page, plus drifting particles */}
       <div aria-hidden className="absolute inset-0 -z-10">
         <img src="/hero-bg.webp" alt="" className="hero-bg size-full object-cover opacity-40" />
@@ -18,7 +19,7 @@ export function Hero() {
       <div className="container-page pt-32 pb-16 md:pt-40 md:pb-20">
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-16">
           <div className="order-2 lg:order-1">
-            <p className="glass inline-flex animate-fade-in items-center gap-2.5 rounded-full px-4 py-2 text-sm text-foreground/90">
+            <p data-xray="AvailabilityBadge" className="glass inline-flex animate-fade-in items-center gap-2.5 rounded-full px-4 py-2 text-sm text-foreground/90">
               <span className="relative flex size-2" aria-hidden>
                 <span className="pulse-dot absolute inline-flex size-full rounded-full bg-primary" />
                 <span className="relative inline-flex size-2 rounded-full bg-primary" />
@@ -56,11 +57,14 @@ export function Hero() {
               </Button>
             </div>
 
-            <SocialLinks className="mt-6 -ml-2 animate-fade-in animation-delay-400" />
+            <div className="mt-6 flex animate-fade-in flex-wrap items-center gap-x-6 gap-y-4 animation-delay-400">
+              <SocialLinks className="-ml-2" />
+              <XRayToggle />
+            </div>
           </div>
 
           {/* Portrait: borderless circle with a soft teal halo */}
-          <div className="relative order-1 w-36 animate-fade-in animation-delay-300 sm:w-44 lg:order-2 lg:mx-auto lg:w-full lg:max-w-sm">
+          <div data-xray="Portrait" className="relative order-1 w-36 animate-fade-in animation-delay-300 sm:w-44 lg:order-2 lg:mx-auto lg:w-full lg:max-w-sm">
             <div aria-hidden className="absolute inset-[-12%] -z-10 rounded-full bg-primary/20 blur-3xl" />
             <div aria-hidden className="portrait-ring absolute -inset-1 rounded-full" />
             <img
@@ -74,7 +78,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mt-20 animate-fade-in animation-delay-600">
+        <div data-xray="SkillMarquee" className="mt-20 animate-fade-in animation-delay-600">
           <p className="mb-5 text-center font-mono text-xs tracking-[0.2em] text-muted-foreground uppercase">
             Tech I work with
           </p>
