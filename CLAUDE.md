@@ -15,7 +15,7 @@ React Router v7 (declarative `<Routes>`) + TanStack Query. Deployed on Vercel fr
 - **Content** lives in `src/config/site.ts` (personal details) and `src/data/*` (projects,
   experience, skills), typed by `src/types/content.ts`. Never hard-code personal details in components.
 - **No secrets in `VITE_*` env vars** — they ship to the browser.
-- **Visual identity (keep it):** dark background, teal `primary`, Inter for text with JetBrains Mono for small
+- **Visual identity (keep it):** dark background, teal `primary`, Inter for text with Geist (`font-accent`) for small
   labels, two-tone section titles (`SectionHeader accent`), frosted `.glass` panels with `.card-hover` glow,
   `.ambient` background light per section, drifting particles + grid horizon in the hero, round portrait with a
   teal halo (no box), `Button variant="animated"` for the racing-border outline button. Clean ≠ plain — don't

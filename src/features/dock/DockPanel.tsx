@@ -58,7 +58,7 @@ export function DockPanel({ widget, onClose }: DockPanelProps) {
         ))}
       </ul>
 
-      <p className="mt-4 font-mono text-xs text-muted-foreground">
+      <p className="mt-4 font-accent text-xs text-muted-foreground">
         <span className="text-primary">●</span> Live data coming soon
       </p>
     </div>

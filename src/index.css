@@ -5,7 +5,8 @@
 /* ------------------------------------------------------------------ */
 @theme {
   --font-sans: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  /* Second typeface: small labels, eyebrows and tags. */
+  --font-accent: 'Geist Variable', 'Geist', ui-sans-serif, system-ui, sans-serif;
 
   --color-background: #0f1418;
   --color-foreground: #f0f2f5;
@@ -127,7 +128,7 @@
   }
 
   .eyebrow {
-    font-family: var(--font-mono);
+    font-family: var(--font-accent);
     font-size: 0.8125rem;
     font-weight: 500;
     letter-spacing: 0.12em;
@@ -178,7 +179,7 @@
     white-space: nowrap;
     border-radius: 4px;
     padding: 1px 6px;
-    font-family: var(--font-mono);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 10.5px;
     line-height: 1.5;
   }
