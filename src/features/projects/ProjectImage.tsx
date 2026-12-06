@@ -21,7 +21,7 @@ export function ProjectImage({ project, className, priority = false }: ProjectIm
         )}
       >
         <Code2 className="size-8 text-primary/70" />
-        <span className="font-mono text-sm text-muted-foreground">{project.tags.slice(0, 3).join(' · ')}</span>
+        <span className="font-accent text-sm text-muted-foreground">{project.tags.slice(0, 3).join(' · ')}</span>
       </div>
     )
   }
