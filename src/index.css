@@ -149,6 +149,56 @@
     border: 1px solid color-mix(in srgb, var(--color-border) 70%, transparent);
   }
 
+  /* ---------------- X-ray mode (src/features/xray) ---------------- */
+  /* A page-sized layer with a faint blueprint grid; outlines sit on top of the content. */
+  .xray-layer {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 60;
+    pointer-events: none;
+    background-image:
+      linear-gradient(to right, color-mix(in oklab, var(--color-primary) 9%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklab, var(--color-primary) 9%, transparent) 1px, transparent 1px);
+    background-size: 24px 24px;
+    animation: fade-in 0.3s ease-out both;
+  }
+
+  .xray-box {
+    border: 1px dashed color-mix(in oklab, var(--color-primary) 75%, transparent);
+    border-radius: 6px;
+    background: color-mix(in oklab, var(--color-primary) 4%, transparent);
+  }
+
+  .xray-label,
+  .xray-size {
+    position: absolute;
+    max-width: calc(100% + 1rem);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    line-height: 1.5;
+  }
+
+  .xray-label {
+    top: -9px;
+    left: 8px;
+    background: var(--color-primary);
+    color: var(--color-primary-foreground);
+    font-weight: 600;
+  }
+
+  .xray-size {
+    right: 8px;
+    bottom: -9px;
+    border: 1px solid color-mix(in oklab, var(--color-primary) 40%, transparent);
+    background: var(--color-background);
+    color: var(--color-primary);
+  }
+
   .glass-strong {
     background-color: color-mix(in srgb, var(--color-surface) 82%, transparent);
     backdrop-filter: blur(24px);

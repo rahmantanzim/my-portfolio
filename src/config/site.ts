@@ -15,6 +15,8 @@ export const site = {
   phone: { display: '+1 (709) 764-7769', href: 'tel:+17097647769' },
   location: "St. John's, NL, Canada",
   resumeUrl: '/Tanzim_Rahman_Resume.pdf',
+  /** This site's own code, linked from X-ray mode. */
+  sourceUrl: 'https://github.com/rahmantanzim/my-portfolio',
 
   availability: {
     headline: 'Open to full-time roles',
