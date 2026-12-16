@@ -22,6 +22,7 @@
 
   --color-success: #4ade80;
   --color-danger: #f87171;
+  --color-warning: #fbbf24;
 
   --animate-marquee: marquee 40s linear infinite;
   --animate-drift: slow-drift 24s ease-in-out infinite;
@@ -46,6 +47,7 @@
 
   --color-success: #15803d;
   --color-danger: #dc2626;
+  --color-warning: #b45309;
 }
 
 /* ------------------------------------------------------------------ */

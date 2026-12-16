@@ -1,6 +1,7 @@
 import { queryOptions } from '@tanstack/react-query'
+import { devExperience as staticExperience, skillGroups as staticSkillGroups } from '@/data/experience'
 import { projects as staticProjects } from '@/data/projects'
-import type { Project } from '@/types/content'
+import type { Experience, Project, SkillGroup } from '@/types/content'
 import { API_URL, ApiError, apiRequest } from './api'
 
 /**
@@ -41,3 +42,27 @@ export const projectQuery = (slug: string) =>
     queryFn: () => fetchProject(slug),
     initialData: useStatic ? (staticProjects.find((p) => p.slug === slug) ?? null) : undefined,
   })
+
+async function fetchSkillGroups(): Promise<SkillGroup[]> {
+  if (useStatic) return staticSkillGroups
+  return apiRequest<SkillGroup[]>('/skills')
+}
+
+async function fetchExperience(): Promise<Experience[]> {
+  if (useStatic) return staticExperience
+  return apiRequest<Experience[]>('/experience')
+}
+
+/** Skills list, grouped as on the Skills section. */
+export const skillGroupsQuery = queryOptions({
+  queryKey: ['skills'],
+  queryFn: fetchSkillGroups,
+  initialData: useStatic ? staticSkillGroups : undefined,
+})
+
+/** Software development roles (not the other work experience). */
+export const experienceQuery = queryOptions({
+  queryKey: ['experience'],
+  queryFn: fetchExperience,
+  initialData: useStatic ? staticExperience : undefined,
+})
