@@ -32,5 +32,10 @@ React Router v7 (declarative `<Routes>`) + TanStack Query. Deployed on Vercel fr
 - **Commits:** one logical change per commit, Conventional Commits style (`feat:`, `fix:`, `refactor:`,
   `chore:`, `docs:`, `style:`, `build:`).
 
+## Job-fit checker
+`src/features/jobfit`: `matcher.ts` is pure and unit-tested. Its vocabulary is `src/data/techTerms.ts`
+(add a technology = one entry; use `matchExact` for names that are also English words). My skills are
+never listed there: they come from `skillGroups`, project tags and experience tags.
+
 ## Before finishing a change
-Run `npm run lint && npm run build` and check the page at mobile (375px) and desktop widths.
+Run `npm run lint && npm test && npm run build` and check the page at mobile (375px) and desktop widths.
