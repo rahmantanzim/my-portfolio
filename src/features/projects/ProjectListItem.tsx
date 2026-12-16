@@ -30,7 +30,7 @@ export function ProjectListItem({ project }: { project: Project }) {
 
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-pretty text-muted-foreground">{project.summary}</p>
 
-      <p className="mt-3 font-mono text-xs text-muted-foreground/80">{project.tags.join('  ·  ')}</p>
+      <p className="mt-3 font-accent text-xs text-muted-foreground/80">{project.tags.join('  ·  ')}</p>
     </article>
   )
 }

@@ -12,7 +12,7 @@ export function XRayToggle({ className }: { className?: string }) {
       onClick={toggle}
       aria-pressed={isOn}
       className={cn(
-        'group inline-flex items-center gap-2 rounded-full border border-dashed px-3.5 py-1.5 font-mono text-xs transition-colors',
+        'group inline-flex items-center gap-2 rounded-full border border-dashed px-3.5 py-1.5 font-accent text-xs transition-colors',
         isOn
           ? 'border-primary bg-primary/10 text-primary'
           : 'border-border-strong text-muted-foreground hover:border-primary hover:text-primary',
