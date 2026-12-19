@@ -80,7 +80,15 @@ export interface Education {
   note?: string
 }
 
+/**
+ * Skills, grouped the way a full-stack app is built. `layer` groups are drawn
+ * as the stack (frontend down to delivery), in order; `rail` groups sit beside
+ * it because they apply to every layer (testing, AI, CMS).
+ */
 export interface SkillGroup {
   label: string
+  /** Plain-words name for the layer, e.g. "What users see". */
+  summary: string
+  placement: 'layer' | 'rail'
   skills: string[]
 }
