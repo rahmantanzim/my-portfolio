@@ -1,4 +1,6 @@
+import type { ComponentType } from 'react'
 import { Clapperboard, CloudSun, GitCommitHorizontal, TrendingUp, Trophy, type LucideIcon } from 'lucide-react'
+import { MarketsWidget } from './markets/MarketsWidget'
 
 export interface DockWidget {
   id: string
@@ -14,6 +16,10 @@ export interface DockWidget {
    * so it must go through the backend (never a VITE_ variable in the browser).
    */
   source: 'backend' | 'public'
+  /** The live panel. Widgets without one show the "coming soon" preview. */
+  content?: ComponentType
+  /** Wider panel on larger screens, for widgets with charts. */
+  wide?: boolean
 }
 
 export const dockWidgets: DockWidget[] = [
@@ -29,6 +35,8 @@ export const dockWidgets: DockWidget[] = [
       { title: 'XEQT', detail: 'iShares All-Equity (TSX)' },
     ],
     source: 'backend',
+    content: MarketsWidget,
+    wide: true,
   },
   {
     id: 'football',

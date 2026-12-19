@@ -79,7 +79,7 @@ export function Hero() {
         </div>
 
         <div data-xray="SkillMarquee" className="mt-20 animate-fade-in animation-delay-600">
-          <p className="mb-5 text-center font-mono text-xs tracking-[0.2em] text-muted-foreground uppercase">
+          <p className="mb-5 text-center font-accent text-xs tracking-[0.2em] text-muted-foreground uppercase">
             Tech I work with
           </p>
           <SkillMarquee />

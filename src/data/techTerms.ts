@@ -83,6 +83,7 @@ export const techTerms: TechTerm[] = [
   { id: 'prisma', name: 'Prisma', category: 'Databases', match: ['Prisma'] },
   { id: 'typeorm', name: 'TypeORM', category: 'Databases', match: ['TypeORM'] },
   { id: 'sqlalchemy', name: 'SQLAlchemy', category: 'Databases', match: ['SQLAlchemy'] },
+  { id: 'alembic', name: 'Alembic', category: 'Databases', match: ['Alembic'] },
 
   // Cloud & DevOps
   { id: 'docker', name: 'Docker', category: 'Cloud & DevOps', match: ['Docker', 'containerization', 'containerisation'] },
@@ -112,6 +113,7 @@ export const techTerms: TechTerm[] = [
   // AI & Data
   { id: 'openai', name: 'OpenAI API', category: 'AI & Data', match: ['OpenAI', 'OpenAI API', 'GPT-4', 'ChatGPT API'] },
   { id: 'gemini', name: 'Gemini API', category: 'AI & Data', match: ['Gemini API', 'Google Gemini'] },
+  { id: 'claude-code', name: 'Claude Code', category: 'AI & Data', match: ['Claude Code'] },
   { id: 'langchain', name: 'LangChain', category: 'AI & Data', match: ['LangChain'] },
   { id: 'llm', name: 'LLMs', category: 'AI & Data', match: ['LLM', 'LLMs', 'large language model', 'large language models', 'generative AI', 'GenAI'] },
   { id: 'machine-learning', name: 'Machine learning', category: 'AI & Data', match: ['machine learning'], matchExact: ['ML'] },

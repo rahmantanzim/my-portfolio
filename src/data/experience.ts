@@ -70,14 +70,33 @@ export const education: Education[] = [
   },
 ]
 
+/** Every skill on the résumé, once, arranged as a full-stack app is built (see SkillGroup). */
 export const skillGroups: SkillGroup[] = [
-  { label: 'Languages', skills: ['TypeScript', 'JavaScript', 'Python', 'PHP', 'SQL', 'Java', 'HTML', 'CSS'] },
-  { label: 'Frontend', skills: ['React', 'Next.js', 'Tailwind CSS', 'Bootstrap', 'jQuery'] },
-  { label: 'Backend', skills: ['Node.js', 'Express', 'Laravel', 'Flask', 'REST APIs', 'JWT auth'] },
   {
-    label: 'Databases',
-    skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Firebase', 'Supabase', 'Mongoose', 'TypeORM'],
+    label: 'Frontend',
+    summary: 'What users see',
+    placement: 'layer',
+    skills: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'TanStack Query', 'Bootstrap', 'HTML', 'CSS'],
   },
-  { label: 'Testing', skills: ['Jest', 'Vitest', 'Pytest', 'Grammar-based fuzzing'] },
-  { label: 'Tools', skills: ['Git', 'GitHub', 'Vercel', 'WordPress', 'WooCommerce', 'cPanel'] },
+  {
+    label: 'Backend',
+    summary: 'How it talks',
+    placement: 'layer',
+    skills: ['Node.js', 'Express', 'FastAPI', 'Python', 'PHP', 'Laravel', 'Java', 'REST APIs', 'JWT'],
+  },
+  {
+    label: 'Data',
+    summary: 'Where data lives',
+    placement: 'layer',
+    skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Firebase', 'Supabase', 'SQL', 'SQLAlchemy', 'Alembic'],
+  },
+  {
+    label: 'Delivery',
+    summary: 'How it ships',
+    placement: 'layer',
+    skills: ['Docker', 'GitHub Actions', 'Git', 'GitHub'],
+  },
+  { label: 'Testing', summary: 'How I know it works', placement: 'rail', skills: ['Pytest', 'Vitest', 'Jest'] },
+  { label: 'AI', summary: 'Models in the loop', placement: 'rail', skills: ['OpenAI API', 'Gemini API', 'scikit-learn', 'Claude Code'] },
+  { label: 'CMS', summary: 'Sites clients run', placement: 'rail', skills: ['WordPress', 'WooCommerce', 'Elementor'] },
 ]
