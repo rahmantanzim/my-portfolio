@@ -202,29 +202,18 @@
     color: var(--color-primary);
   }
 
-  /* Skills stack (src/features/skills): the line joining the layers, and a "request" travelling down it. */
+  /* Skills stack (src/features/skills): a quiet line joining the layers. */
   .stack-line {
     position: absolute;
-    top: 2.1rem;
-    bottom: 2rem;
-    left: calc(0.525rem - 0.5px);
+    top: 1.5rem;
+    bottom: 1.5rem;
+    left: 0.5rem;
     width: 1px;
     background: linear-gradient(
       to bottom,
-      color-mix(in oklab, var(--color-primary) 70%, transparent),
-      color-mix(in oklab, var(--color-primary) 15%, transparent)
+      color-mix(in oklab, var(--color-primary) 55%, transparent),
+      color-mix(in oklab, var(--color-primary) 10%, transparent)
     );
-  }
-
-  .stack-pulse {
-    position: absolute;
-    left: -3px;
-    width: 7px;
-    height: 7px;
-    border-radius: 9999px;
-    background: var(--color-primary);
-    box-shadow: 0 0 12px 2px color-mix(in oklab, var(--color-primary) 60%, transparent);
-    animation: stack-pulse 4.5s cubic-bezier(0.45, 0, 0.55, 1) infinite;
   }
 
   .glass-strong {
@@ -465,21 +454,6 @@
   }
 }
 
-@keyframes stack-pulse {
-  0% {
-    top: 0;
-    opacity: 0;
-  }
-  10%,
-  85% {
-    opacity: 1;
-  }
-  100% {
-    top: 100%;
-    opacity: 0;
-  }
-}
-
 @keyframes pulse-dot {
   75%,
   100% {
@@ -501,10 +475,6 @@
   }
 
   .particles {
-    display: none;
-  }
-
-  .stack-pulse {
     display: none;
   }
 
