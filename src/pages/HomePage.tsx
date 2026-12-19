@@ -4,6 +4,7 @@ import { Certifications } from '@/features/certifications/Certifications'
 import { Contact } from '@/features/contact/Contact'
 import { Experience } from '@/features/experience/Experience'
 import { Hero } from '@/features/hero/Hero'
+import { JobFit } from '@/features/jobfit/JobFit'
 import { FeaturedProjects } from '@/features/projects/FeaturedProjects'
 import { Skills } from '@/features/skills/Skills'
 import { Testimonials } from '@/features/testimonials/Testimonials'
@@ -19,6 +20,7 @@ export function HomePage() {
       <FeaturedProjects />
       <Experience />
       <Skills />
+      <JobFit />
       {sections.certifications && <Certifications />}
       {sections.testimonials && <Testimonials />}
       <Contact />
