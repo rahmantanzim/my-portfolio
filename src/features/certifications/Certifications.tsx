@@ -30,7 +30,7 @@ export function Certifications() {
         <ul className="grid gap-4 md:grid-cols-3">
           {certifications.map((c) => (
             <li key={c.title} className="flex flex-col rounded-2xl border border-border bg-card p-5">
-              <p className="font-mono text-xs text-muted-foreground">{c.year}</p>
+              <p className="font-accent text-xs text-muted-foreground">{c.year}</p>
               <p className="mt-2 font-medium text-pretty">{c.title}</p>
               <p className="mt-1 text-sm text-muted-foreground">{c.issuer}</p>
               {c.credentialUrl && (
