@@ -6,7 +6,7 @@ import { SkillGroupCard } from './SkillGroupCard'
 
 /**
  * Skills drawn as a full-stack app: layers from what users see down to how it
- * ships, joined by a line a request travels along, with testing, AI and CMS
+ * ships, joined by a quiet line, with testing, AI and CMS
  * beside them. Picking a skill shows where I've used it.
  */
 export function Skills() {
@@ -26,15 +26,13 @@ export function Skills() {
           eyebrow="Full stack"
           title="From pixels to"
           accent="Postgres"
-          description="Every layer I work in. Pick a skill to see where I’ve used it; the dots show how many projects or jobs."
+          description="Every layer I work in, from the page to the deploy. Pick a skill to see where I’ve used it."
         />
 
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-8">
           {/* The stack */}
           <div className="relative pl-7 md:pl-9">
-            <div aria-hidden className="stack-line">
-              <span className="stack-pulse" />
-            </div>
+            <div aria-hidden className="stack-line" />
             <ol className="space-y-4">
               {layers.map((group, i) => (
                 <Reveal as="li" key={group.label} delay={i * 70}>

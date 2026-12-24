@@ -27,14 +27,6 @@ export function SkillGroupCard({ group, index, matcher, profile, selected, onSel
 
   return (
     <div className={cn('glass card-hover relative rounded-2xl', isLayer ? 'p-5 md:p-6' : 'p-5')}>
-      {/* Node on the stack line */}
-      {isLayer && (
-        <span
-          aria-hidden
-          className="absolute top-7 -left-[1.6rem] size-3 rounded-full border-2 border-primary bg-background md:-left-[2.1rem]"
-        />
-      )}
-
       <div className="flex items-baseline gap-3">
         {index !== undefined && (
           <span aria-hidden className="text-xs font-medium text-muted-foreground tabular-nums">
@@ -50,7 +42,6 @@ export function SkillGroupCard({ group, index, matcher, profile, selected, onSel
           <li key={skill}>
             <SkillChip
               name={skill}
-              uses={evidenceFor(skill).filter((e) => e.kind !== 'toolkit').length}
               isSelected={skill === selectedHere}
               controls={proofId}
               onSelect={() => onSelect(skill === selected ? null : skill)}
